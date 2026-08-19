@@ -1,0 +1,12 @@
+```text
+pandas
+numpy
+scikit-learn
+catboost
+matplotlib
+seaborn
+shap
+optuna
+joblib
+streamlit
+```

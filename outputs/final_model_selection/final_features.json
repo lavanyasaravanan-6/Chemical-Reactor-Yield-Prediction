@@ -1,0 +1,20 @@
+[
+    "flow_rate_L_min",
+    "concentration_mol_L",
+    "inlet_temperature_K",
+    "length_m",
+    "jacket_temperature_K",
+    "flow_concentration_ratio",
+    "length_flow_ratio",
+    "concentration_flow_ratio",
+    "temperature_difference_K",
+    "absolute_temperature_difference_K",
+    "flow_concentration_interaction",
+    "temperature_concentration_interaction",
+    "temperature_flow_interaction",
+    "length_flow_interaction",
+    "length_concentration_interaction",
+    "temperature_length_interaction",
+    "temperature_ratio",
+    "temperature_sum"
+]

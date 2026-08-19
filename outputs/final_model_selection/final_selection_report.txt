@@ -1,0 +1,53 @@
+FINAL MODEL SELECTION REPORT
+======================================================================
+
+Feature Set: All_Engineered
+Model: Balanced_7
+Number of Features: 18
+
+FEATURES
+----------------------------------------------------------------------
+- flow_rate_L_min
+- concentration_mol_L
+- inlet_temperature_K
+- length_m
+- jacket_temperature_K
+- flow_concentration_ratio
+- length_flow_ratio
+- concentration_flow_ratio
+- temperature_difference_K
+- absolute_temperature_difference_K
+- flow_concentration_interaction
+- temperature_concentration_interaction
+- temperature_flow_interaction
+- length_flow_interaction
+- length_concentration_interaction
+- temperature_length_interaction
+- temperature_ratio
+- temperature_sum
+
+VALIDATION METRICS
+----------------------------------------------------------------------
+Train RMSE: 11.492556
+Validation RMSE: 20.200387
+RMSE Gap: 8.707832
+Train R2: 0.909458
+Validation R2: 0.699368
+R2 Gap: 0.210090
+Validation STD: 2.137436
+
+MODEL PARAMETERS
+----------------------------------------------------------------------
+depth: 5
+iterations: 400
+learning_rate: 0.025
+l2_leaf_reg: 25
+bagging_temperature: 2
+random_strength: 1
+
+SELECTION METHOD
+----------------------------------------------------------------------
+Validation RMSE weight: 0.50
+Validation R2 weight: 0.25
+RMSE Gap weight: 0.15
+Validation STD weight: 0.10

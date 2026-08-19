@@ -1,0 +1,50 @@
+{
+    "feature_set": "All_Engineered",
+    "model": "Balanced_7",
+    "features": [
+        "flow_rate_L_min",
+        "concentration_mol_L",
+        "inlet_temperature_K",
+        "length_m",
+        "jacket_temperature_K",
+        "flow_concentration_ratio",
+        "length_flow_ratio",
+        "concentration_flow_ratio",
+        "temperature_difference_K",
+        "absolute_temperature_difference_K",
+        "flow_concentration_interaction",
+        "temperature_concentration_interaction",
+        "temperature_flow_interaction",
+        "length_flow_interaction",
+        "length_concentration_interaction",
+        "temperature_length_interaction",
+        "temperature_ratio",
+        "temperature_sum"
+    ],
+    "target": "overall_yield",
+    "parameters": {
+        "depth": 5,
+        "iterations": 400,
+        "learning_rate": 0.025,
+        "l2_leaf_reg": 25,
+        "bagging_temperature": 2,
+        "random_strength": 1
+    },
+    "validation_metrics": {
+        "train_rmse": 11.492555522641123,
+        "validation_rmse": 20.20038747824957,
+        "rmse_gap": 8.707831955608448,
+        "train_r2": 0.9094581789383704,
+        "validation_r2": 0.6993679723127156,
+        "r2_gap": 0.2100902066256548,
+        "validation_std": 2.1374362404985763
+    },
+    "selection_method": {
+        "validation_rmse_weight": 0.5,
+        "validation_r2_weight": 0.25,
+        "rmse_gap_weight": 0.15,
+        "validation_std_weight": 0.1,
+        "rmse_tolerance_percent": 2.0,
+        "minimum_rmse_tolerance": 0.5
+    }
+}
